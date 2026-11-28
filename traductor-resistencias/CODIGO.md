@@ -201,7 +201,7 @@ botonAgregarACircuito.addEventListener("click", () => {
 
 ## Generado con IA
 
-El programa no tiene lógica generada con IA. Lo único agregado con inteligencia artificial es esta documentación: este archivo, el panel `visor/` y el botón que lo abre (marcado con `[IA]` en `index.html`).
+El programa no tiene lógica generada con IA. Lo único agregado con inteligencia artificial es esta documentación: este archivo, el panel `utilidades/visor/` y el botón que lo abre (marcado con `[IA]` en `index.html`).
 
 ### Botón "Ver código"
 
