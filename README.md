@@ -35,6 +35,7 @@ Las capturas y diagramas UML de cada proyecto están en `utilidades/evidencias/<
 |---|---|
 | `utilidades/evidencias/` | Diagramas UML y capturas de pruebas, una carpeta por proyecto |
 | `utilidades/visor/` | Panel "Ver código" que usan las versiones web |
+| `utilidades/documentacion-word/` | `DOCUMENTACION_FINAL.docx` editable (formato de la universidad) del que se generan los PDF |
 | `utilidades/rubricas/` | Rúbricas y guía de documentación del curso |
 | `utilidades/Actividad-Coursera/` | Actividad aparte del curso (no forma parte del ordinario) |
 | `index.html` | Portada de GitHub Pages (debe quedarse en la raíz) |
